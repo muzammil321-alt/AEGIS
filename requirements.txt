@@ -1,0 +1,6 @@
+# Server only — the AEGIS core (agents, detector, consensus, db, research)
+# is pure Python stdlib and its tests need none of these.
+fastapi>=0.110
+uvicorn>=0.29
+# Optional: enables the guarded IsolationForest path in backend/ml/detector.py
+scikit-learn>=1.4

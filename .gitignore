@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.env
+*.pkl
+data/US_Accidents_March23.csv
